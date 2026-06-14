@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+openai
+pinecone-client
+langchain
+pypdf
+python-docx
+slack-sdk
+python-dotenv
+authlib
+requests

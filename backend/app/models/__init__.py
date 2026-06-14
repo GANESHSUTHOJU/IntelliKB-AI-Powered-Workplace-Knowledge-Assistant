@@ -1,0 +1,1 @@
+# IntelliKB Database Models package
